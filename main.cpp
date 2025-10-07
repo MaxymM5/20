@@ -2,9 +2,9 @@
 using namespace std;
 
 struct student {
-    string name;
-    string age;
-    string address;
+    string name = "name";
+    int age = 12;
+    string address = "home";
 };
 
 int main() {
